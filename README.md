@@ -1,4 +1,4 @@
-# This is a fork of the TimeSformer implementation, fixed some issue for compability with newer version of python (3.13) an adoptation for uv (python package manager)
+# This is a fork of the TimeSformer implementation, fixed some issues so it compatible with newer version of python (3.13) and change to using uv for manage packages
 
 # TimeSformer
 
